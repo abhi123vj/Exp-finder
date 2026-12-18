@@ -1,0 +1,9 @@
+{
+    "python.testing.unittestEnabled": true,
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestArgs": ["-s", "tests", "-t", ".", "-p", "test_*.py"],
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "files.associations": { ".env.example": "dotenv" }
+}
